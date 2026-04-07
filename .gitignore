@@ -1,0 +1,4 @@
+appsettings.json
+.dotnet/
+bin/
+obj/
